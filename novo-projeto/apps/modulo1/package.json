@@ -1,0 +1,28 @@
+{
+  "name": "@novo/modulo1",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"vite build --watch\" \"vite preview --port 3001\"",
+    "build": "vite build",
+    "preview": "vite preview --port 3001",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@novo/design-system": "*",
+    "@novo/store": "*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@originjs/vite-plugin-federation": "^1.3.6",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "concurrently": "^9.2.1",
+    "typescript": "^5.7.0",
+    "vite": "^5.4.0"
+  }
+}

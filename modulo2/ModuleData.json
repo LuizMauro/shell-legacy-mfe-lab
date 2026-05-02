@@ -1,0 +1,11 @@
+{
+  "basename": "/",
+  "theme": {
+    "global": {
+      "main": {
+        "colorAction": "#1A7A5E",
+        "fontTitle": "'Inter', sans-serif"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "modulo1",
+    "family": "merchant",
+    "type": "mfe",
+    "remoteName": "mfe_modulo1",
+    "remoteEntry": "http://localhost:3001/remoteEntry.js",
+    "exposedModule": "./App"
+  },
+  {
+    "name": "modulo2",
+    "family": "merchant",
+    "type": "legacy",
+    "moduleBaseUrl": "http://localhost:4000"
+  }
+]
